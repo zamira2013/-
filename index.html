@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280" />
+  <title>NovaStudio — Raqamli Mahsulotlar va Dizayn Studiyasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5' },
+            slate: { 950: '#090d16' }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased min-w-[1140px]">
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-brand-500/20">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+        </div>
+        <span class="text-xl font-bold tracking-tight text-white">Nova<span class="text-brand-500">Studio</span></span>
+      </a>
+      <nav class="flex items-center gap-9 text-sm font-medium text-slate-300">
+        <a href="#imkoniyatlar" class="hover:text-white transition-colors">Imkoniyatlar</a>
+        <a href="#jarayon" class="hover:text-white transition-colors">Ish jarayoni</a>
+        <a href="#tariflar" class="hover:text-white transition-colors">Tariflar</a>
+        <a href="#aloqa" class="hover:text-white transition-colors">Bog'lanish</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="#aloqa" class="text-sm font-medium text-slate-300 hover:text-white px-4 py-2.5">Konsultatsiya</a>
+        <a href="#tariflar" class="text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white px-5 py-2.5 rounded-xl shadow-md shadow-brand-600/25 transition-all">Boshlash</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden pt-20 pb-28">
+    <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[960px] h-[440px] rounded-full bg-brand-600/15 blur-3xl"></div>
+    <div class="max-w-7xl mx-auto px-8 relative z-10 grid grid-cols-12 gap-12 items-center">
+      <div class="col-span-7 space-y-7">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/25 text-brand-400 text-xs font-semibold uppercase tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          1-Tema • Dark Indigo Tech
+        </div>
+        <h1 class="text-5xl font-extrabold tracking-tight text-white leading-[1.12]">
+          Kuchli <span class="bg-gradient-to-r from-brand-400 via-indigo-300 to-cyan-300 bg-clip-text text-transparent">Desktop</span> tajriba bilan biznesingizni tezlashtiring
+        </h1>
+        <p class="text-lg text-slate-400 leading-relaxed max-w-2xl">
+          Zamonaviy veb-interfeyslar, analitik panellar va konversiyani oshiruvchi landing sahifalar. Katta ekranlar uchun optimallashtirilgan arxitektura.
+        </p>
+        <div class="flex items-center gap-4 pt-2">
+          <a href="#tariflar" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white font-semibold px-7 py-4 rounded-xl shadow-lg shadow-brand-600/30 transition-all">Loyiha boshlash →</a>
+          <a href="#imkoniyatlar" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-7 py-4 rounded-xl transition-all">Imkoniyatlarni ko'rish</a>
+        </div>
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-800/80 max-w-xl">
+          <div><div class="text-3xl font-bold text-white">99.9%</div><div class="text-xs text-slate-400 mt-1">Ishlash barqarorligi</div></div>
+          <div><div class="text-3xl font-bold text-white">&lt; 0.8s</div><div class="text-xs text-slate-400 mt-1">Yuklanish tezligi</div></div>
+          <div><div class="text-3xl font-bold text-white">120+</div><div class="text-xs text-slate-400 mt-1">Topshirilgan loyihalar</div></div>
+        </div>
+      </div>
+
+      <div class="col-span-5">
+        <div class="rounded-2xl bg-slate-900/90 border border-slate-800 shadow-2xl overflow-hidden">
+          <div class="px-5 py-3.5 bg-slate-950/70 border-b border-slate-800 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+              <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+            </div>
+            <span class="text-xs font-mono text-slate-400">dashboard.novastudio.uz</span>
+          </div>
+          <div class="p-6 space-y-5">
+            <div class="flex items-center justify-between">
+              <div><p class="text-xs text-slate-400">Oylik konversiya</p><p class="text-2xl font-bold text-white mt-0.5">+48.6%</p></div>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/25">+12.4% o'sish</span>
+            </div>
+            <div class="grid grid-cols-6 gap-2.5 items-end h-32 pt-4 px-2 rounded-xl bg-slate-950/60 border border-slate-800/80">
+              <div class="h-12 rounded-t-md bg-slate-700/70"></div>
+              <div class="h-16 rounded-t-md bg-slate-700/80"></div>
+              <div class="h-20 rounded-t-md bg-brand-600/60"></div>
+              <div class="h-24 rounded-t-md bg-brand-600/80"></div>
+              <div class="h-28 rounded-t-md bg-brand-500"></div>
+              <div class="h-32 rounded-t-md bg-gradient-to-t from-brand-500 to-cyan-400"></div>
+            </div>
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="p-3.5 rounded-xl bg-slate-950/60 border border-slate-800/80"><div class="text-xs text-slate-400">Faol sessiyalar</div><div class="text-lg font-bold text-white mt-1">14,820</div></div>
+              <div class="p-3.5 rounded-xl bg-slate-950/60 border border-slate-800/80"><div class="text-xs text-slate-400">O'rtacha vaqt</div><div class="text-lg font-bold text-white mt-1">4m 32s</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="imkoniyatlar" class="py-24 border-t border-slate-800/70 bg-slate-900/30">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="flex items-end justify-between mb-14">
+        <div><span class="text-xs font-bold uppercase tracking-widest text-brand-400">Afzalliklar</span><h2 class="text-3xl font-bold text-white mt-2">Desktop ekranlar uchun puxta tizim</h2></div>
+        <p class="text-sm text-slate-400 max-w-sm">Har bir blok foydalanuvchi diqqatini asosiy maqsadga yo'naltiradi.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-7">
+        <div class="p-7 rounded-2xl bg-slate-900/80 border border-slate-800"><h3 class="text-lg font-semibold text-white">Keng Grid Arxitektura</h3><p class="text-sm text-slate-400 mt-2.5 leading-relaxed">12 ustunli zamonaviy grid tizimi yordamida ma'lumotlar va kartalar tartibli joylashtiriladi.</p></div>
+        <div class="p-7 rounded-2xl bg-slate-900/80 border border-slate-800"><h3 class="text-lg font-semibold text-white">Tailwind CSS Utilitarlari</h3><p class="text-sm text-slate-400 mt-2.5 leading-relaxed">Tez o'zgartiriladigan va kengaytiriladigan vizual komponentlar tizimi.</p></div>
+        <div class="p-7 rounded-2xl bg-slate-900/80 border border-slate-800"><h3 class="text-lg font-semibold text-white">Semantik va Xavfsiz Kod</h3><p class="text-sm text-slate-400 mt-2.5 leading-relaxed">SEO talablariga mos HTML5 semantikasi va toza struktura.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jarayon" class="py-24">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16"><span class="text-xs font-bold uppercase tracking-widest text-brand-400">Ish jarayoni</span><h2 class="text-3xl font-bold text-white mt-2">G'oyadan tayyor sahifagacha 3 qadam</h2></div>
+      <div class="grid grid-cols-3 gap-8">
+        <div class="p-7 rounded-2xl bg-slate-900/60 border border-slate-800"><span class="text-4xl font-black text-brand-500/30">01</span><h3 class="text-lg font-semibold text-white mt-2">Tahlil va Struktura</h3><p class="text-sm text-slate-400 mt-2">Maqsadli auditoriya va sahifa bo'limlari ketma-ketligi aniqlanadi.</p></div>
+        <div class="p-7 rounded-2xl bg-slate-900/60 border border-slate-800"><span class="text-4xl font-black text-brand-500/30">02</span><h3 class="text-lg font-semibold text-white mt-2">UI &amp; Tailwind Layout</h3><p class="text-sm text-slate-400 mt-2">Desktop ekranlar uchun aniq tipografiya va rang balansi yig'iladi.</p></div>
+        <div class="p-7 rounded-2xl bg-slate-900/60 border border-slate-800"><span class="text-4xl font-black text-brand-500/30">03</span><h3 class="text-lg font-semibold text-white mt-2">Test va Topshirish</h3><p class="text-sm text-slate-400 mt-2">Brauzerlarda tekshirilib, toza loyiha fayllari topshiriladi.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tariflar" class="py-24 border-t border-slate-800/70 bg-slate-900/30">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16"><span class="text-xs font-bold uppercase tracking-widest text-brand-400">Tariflar</span><h2 class="text-3xl font-bold text-white mt-2">Loyihangizga mos paketni tanlang</h2></div>
+      <div class="grid grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+          <div><h3 class="text-lg font-semibold text-white">Start</h3><div class="mt-4 text-4xl font-extrabold text-white">$190</div><ul class="mt-6 space-y-3 text-sm text-slate-300"><li>✓ 1 ta Desktop Landing Page</li><li>✓ Tailwind CSS komponentlar</li><li>✓ Aloqa formasi</li></ul></div>
+          <a href="#aloqa" class="mt-8 block text-center py-3 rounded-xl border border-slate-700 hover:bg-slate-800 text-sm font-semibold text-white">Tanlash</a>
+        </div>
+        <div class="p-8 rounded-2xl bg-slate-900 border-2 border-brand-500 shadow-2xl flex flex-col justify-between">
+          <div><h3 class="text-lg font-semibold text-white">Business Pro</h3><div class="mt-4 text-4xl font-extrabold text-white">$450</div><ul class="mt-6 space-y-3 text-sm text-slate-200"><li>✓ Kengaytirilgan Desktop Landing</li><li>✓ Interaktiv grafik bloklar</li><li>✓ SEO va tezlik optimizatsiyasi</li></ul></div>
+          <a href="#aloqa" class="mt-8 block text-center py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-sm font-semibold text-white">Boshlash</a>
+        </div>
+        <div class="p-8 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+          <div><h3 class="text-lg font-semibold text-white">Enterprise</h3><div class="mt-4 text-4xl font-extrabold text-white">Kelishuv</div><ul class="mt-6 space-y-3 text-sm text-slate-300"><li>✓ Ko'p sahifali Desktop tizim</li><li>✓ Maxsus UI dizayn tizimi</li><li>✓ Backend integratsiya</li></ul></div>
+          <a href="#aloqa" class="mt-8 block text-center py-3 rounded-xl border border-slate-700 hover:bg-slate-800 text-sm font-semibold text-white">Bog'lanish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aloqa" class="py-24">
+    <div class="max-w-4xl mx-auto px-8">
+      <div class="p-10 rounded-3xl bg-slate-900/90 border border-slate-800">
+        <h2 class="text-3xl font-bold text-white text-center mb-8">Loyiha bo'yicha so'rov qoldiring</h2>
+        <form onsubmit="event.preventDefault(); document.getElementById('s1').classList.remove('hidden');" class="grid grid-cols-2 gap-5">
+          <input type="text" required placeholder="Ismingiz" class="px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-brand-500" />
+          <input type="text" required placeholder="@telegram yoki email" class="px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-brand-500" />
+          <textarea rows="4" required placeholder="Loyiha haqida qisqacha..." class="col-span-2 px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-brand-500"></textarea>
+          <div class="col-span-2 flex items-center justify-between">
+            <span id="s1" class="hidden text-sm text-emerald-400 font-medium">✓ So'rovingiz yuborildi!</span>
+            <button type="submit" class="ml-auto bg-brand-600 hover:bg-brand-500 text-white font-semibold px-8 py-3.5 rounded-xl cursor-pointer">Yuborish</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/80 py-10 text-sm text-slate-400">
+    <div class="max-w-7xl mx-auto px-8 flex items-center justify-between">
+      <div>© 2026 <span class="text-white font-semibold">NovaStudio</span> — Dark Indigo Theme</div>
+      <div class="flex gap-6"><a href="#imkoniyatlar">Imkoniyatlar</a><a href="#tariflar">Tariflar</a><a href="#aloqa">Aloqa</a></div>
+    </div>
+  </footer>
+</body>
+</html>
